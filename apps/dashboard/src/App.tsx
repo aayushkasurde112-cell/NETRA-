@@ -221,7 +221,7 @@ export default function App() {
     fetchWeather();
     const interval = setInterval(fetchWeather, 600000); // 10 mins
     return () => clearInterval(interval);
-  }, []);
+  }, [setWeather]);
 
   // Simulation refs
   type Agent = { 
